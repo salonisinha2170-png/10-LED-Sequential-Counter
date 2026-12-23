@@ -21,6 +21,8 @@ Designed a 10-LED Sequential Decade Counter PCB using an **NE555 Timer**, **74LS
 
 ![Project Screenshot 2](Screenshot%202026-12-23%20at%2021.02.17.png)
 
+![EPWave Simulation Waveform](cap.jpeg)
+
 ## Repository Structure
 | File | Description |
 | :--- | :--- |
