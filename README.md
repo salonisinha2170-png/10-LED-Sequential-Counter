@@ -21,5 +21,23 @@ Designed a 10-LED Sequential Decade Counter PCB using an **NE555 Timer**, **74LS
 
 ![Project Screenshot 2](Screenshot%202026-12-23%20at%2021.02.17.png)
 
+## Repository Structure
+| File | Description |
+| :--- | :--- |
+| `ic_74ls90.v` | Verilog model for 74LS90 Decade Counter (BCD mode, reset-to-0 & set-to-9) |
+| `ic_74ls42.v` | Verilog model for 74LS42 BCD-to-Decimal Decoder (active-low outputs) |
+| `sequential_counter_top.v` | Top-level module connecting 74LS90 → 74LS42 |
+| `tb_sequential_counter.v` | Testbench with `$monitor` output and VCD waveform dump |
+| `LICENSE` | CERN Open Hardware Licence Version 2 - Permissive |
+
+## Running the Verilog Simulation
+Compile and run the testbench using Icarus Verilog (`iverilog`), Aldec Riviera-PRO, or EDA Playground:
+
+```bash
+iverilog -o counter_sim ic_74ls90.v ic_74ls42.v sequential_counter_top.v tb_sequential_counter.v
+vvp counter_sim
+gtkwave counter_wave.vcd
+```
+
 ## License
 This hardware design is licensed under the **CERN Open Hardware Licence Version 2 - Permissive (CERN-OHL-P-2.0)**. See the [LICENSE](LICENSE) file for details.
